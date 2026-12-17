@@ -1,0 +1,13 @@
+build/
+cmake-build-*/
+*.db
+*.db-wal
+*.db-shm
+*.o
+*.exe
+
+# Qt Creator and local data
+.qtcreator/
+CMakeLists.txt.user*
+*.db.lock
+*.db-journal
