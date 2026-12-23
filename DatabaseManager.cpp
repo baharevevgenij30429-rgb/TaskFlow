@@ -9,7 +9,7 @@ void checkSqlite(int code, sqlite3* db, const std::string& context) {
         throw std::runtime_error(context + ": " + sqlite3_errmsg(db));
     }
 }
-} // namespace
+} 
 
 DatabaseManager::DatabaseManager(const std::string& databaseFile) {
     if (sqlite3_open(databaseFile.c_str(), &db_) != SQLITE_OK) {
