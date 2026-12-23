@@ -8,7 +8,7 @@ namespace {
 bool validPriority(Priority p) {
     return p == Priority::LOW || p == Priority::MEDIUM || p == Priority::HIGH;
 }
-} // namespace
+} 
 
 int TaskManager::addTask(const std::string& title, Priority priority,
                          const std::string& deadline) {
