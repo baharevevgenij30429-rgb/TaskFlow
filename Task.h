@@ -39,8 +39,8 @@ public:
     bool isOverdue() const;
 
     static bool isValidTitle(const std::string& title);
-    static bool isValidDate(const std::string& date);       // Calendar check; past dates allowed
-    static bool isValidDeadline(const std::string& date);   // New/edited deadlines cannot be in the past
+    static bool isValidDate(const std::string& date);
+    static bool isValidDeadline(const std::string& date);   
 };
 
 std::string toString(Priority priority);
